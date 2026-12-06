@@ -1,20 +1,22 @@
-def phone():
-    print("Calling....")
-    print("Message")
-print("Ring tone")
-phone()
-print("End the call..")
 
-def mul(a,b):
-    ans=a*b
-    print("mul=",ans)
-a=5
-b=5
-mul(a,b)
+def add():
+    a=5
+    b=9
+    ans=a+b
+    print(ans)
+add()
+def greet(Name,Time):
+    print("Hello",Name,"Good",Time)
+greet("Mandar","Morning")
 
-def mul(a,b):
-    ans=a*b
-    print("mul=",ans)
-a=int(input("Enter the value"))
-b=int(input("Enter the value"))
-mul(a,b)
+def add(a,b):
+    ans=a+b
+    print(ans)
+add(2,4)
+
+def sub(a,b):
+    ans=a+b
+    return ans
+total=add(12,56)
+print(total)
+
